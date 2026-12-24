@@ -32,6 +32,7 @@ export { default as PlayFillIcon } from './PlayFill';
 export { default as PortraitArrowIcon } from './PortraitArrow';
 export { default as QuestionMarkIcon } from './QuestionMark';
 export { default as RewindIcon } from './Rewind';
+export { default as RobotFaceFilledIcon } from './RobotFaceFilled';
 export { default as RootXIcon } from './RootX';
 export { default as SquareFillIcon } from './SquareFill';
 export { default as TextAddIcon } from './TextAdd';

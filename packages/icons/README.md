@@ -6,7 +6,7 @@ React 프로젝트용 아이콘 컴포넌트. 세 갈래로 나뉜다.
 | --- | --- | --- | --- |
 | `@teamturing/icons` | 구 자사 아이콘 291개 | 두꺼운 면, `fill="currentColor"` | **동결** |
 | `@teamturing/icons/lucide` | [lucide](https://lucide.dev) 2089개 | 선, `stroke-width="2"` | 업스트림 버전 업 |
-| `@teamturing/icons/gpai` | GPAI 디자인 시스템 아이콘 52개 | 얇은 외곽선 중심, `fill="currentColor"` | **신규 추가** |
+| `@teamturing/icons/gpai` | GPAI 디자인 시스템 아이콘 53개 | 얇은 외곽선 중심, `fill="currentColor"` | **신규 추가** |
 
 ```tsx
 import { SearchIcon } from '@teamturing/icons';
@@ -40,7 +40,7 @@ lucide 이름은 공식 문서의 이름에 접미사만 붙인 형태다. `sear
 
 ### 이름이 겹치는 아이콘
 
-현재 gpai 52개 중 15개가 루트에 같은 이름으로 있다 — `AiSquareIcon`, `ArrowCurvedIcon`,
+현재 gpai 53개 중 15개가 루트에 같은 이름으로 있다 — `AiSquareIcon`, `ArrowCurvedIcon`,
 `ArrowElbowIcon`, `CaretDownIcon`, `CaretLeftIcon`, `CaretRightIcon`, `CaretUpIcon`,
 `EyesTwoIcon`, `LandscapeArrowIcon`, `PauseIcon`, `PortraitArrowIcon`, `RootXIcon`,
 `ThunderIcon`, `TwinkleIcon`, `YoutubeIcon`. 전부 같은 개념을 새 스타일로 다시 그린 것이다.
