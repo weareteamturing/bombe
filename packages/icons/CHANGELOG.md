@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [5.1.0](https://github.com/weareteamturing/bombe/compare/@teamturing/icons@5.0.0...@teamturing/icons@5.1.0) (2026-12-24)
+
+### Features
+
+- **icons:** add RobotFaceFilled to the gpai set ([ff31564](https://github.com/weareteamturing/bombe/commit/ff31564449b7cba8a81a0f1d883409140b757445))
+
 # [5.0.0](https://github.com/weareteamturing/bombe/compare/@teamturing/icons@4.3.0...@teamturing/icons@5.0.0) (2026-11-18)
 
 ### Bug Fixes

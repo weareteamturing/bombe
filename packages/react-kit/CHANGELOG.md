@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.1.18](https://github.com/weareteamturing/bombe/compare/@teamturing/react-kit@3.1.17...@teamturing/react-kit@3.1.18) (2026-12-24)
+
+**Note:** Version bump only for package @teamturing/react-kit
+
 ## [3.1.17](https://github.com/weareteamturing/bombe/compare/@teamturing/react-kit@3.1.16...@teamturing/react-kit@3.1.17) (2026-11-18)
 
 **Note:** Version bump only for package @teamturing/react-kit
